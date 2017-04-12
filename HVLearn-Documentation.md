@@ -35,6 +35,4 @@ The project contains 3 main folders (modules). <br />
 * List all minimum accepted strings from a DFA
 
 <b>ssl</b> is written in c. This folder contains an example implementation of SSL/TLS which is to be learned by HVLearn. We use GnuTLS as an example for using our framework.
-
-## Adding a new SUL
-## DFA compare and equivalence test     
+    
